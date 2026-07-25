@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anganwadi Health Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="login-layout">
+      <section class="welcome-panel">
+        <div class="brand"><span class="brand-mark"><i data-lucide="heart-pulse"></i></span><span>Anganwadi</span></div>
+        <div class="welcome-copy">
+          <p class="welcome-kicker">Child wellness, connected</p>
+          <h1>Every child deserves a healthy start.</h1>
+          <p>Track growth, nutrition, immunisation and care records from one place.</p>
+        </div>
+        <img class="welcome-art" src="assets/anganwadi-welcome.png" alt="Anganwadi health worker with children" />
+        <div class="welcome-footer"><span>Government of India</span><span>Integrated Child Development Services</span></div>
+      </section>
+
+      <section class="access-panel">
+        <div id="authSection" class="access-card">
+          <div class="access-heading"><span class="section-icon pink"><i data-lucide="shield-check"></i></span><div><p class="eyebrow">Secure access</p><h2>Welcome back</h2></div></div>
+          <p class="subtle">Sign in to access your Anganwadi health records.</p>
+          <form id="loginForm" class="login-form">
+            <label>Email or mobile number<input id="loginEmail" type="email" required value="admin@anganwadi.gov" autocomplete="email" /></label>
+            <label>Password<span class="password-field"><input id="loginPassword" type="password" required value="Admin@123" autocomplete="current-password" /><i data-lucide="eye"></i></span></label>
+            <div class="form-row"><label class="check-label"><input type="checkbox" checked /> <span>Remember me</span></label><a href="#">Forgot password?</a></div>
+            <button type="submit" class="primary-button">Sign in <i data-lucide="arrow-right"></i></button>
+            <p id="authMessage" class="message" aria-live="polite"></p>
+          </form>
+          <div class="or-divider"><span>or continue with</span></div>
+          <button type="button" class="sso-button"><i data-lucide="landmark"></i> Government SSO</button>
+          <p class="terms">By signing in, you agree to the programme data privacy guidelines.</p>
+          <form id="registerForm" class="hidden"><input id="registerName" value="New Worker" /><input id="registerEmail" value="" /><input id="registerPassword" value="" /></form>
+        </div>
+
+        <div id="dashboardSection" class="selection-card hidden">
+          <button id="logoutButton" type="button" class="icon-button logout" aria-label="Log out" title="Log out"><i data-lucide="log-out"></i></button>
+          <p class="eyebrow">Select workspace</p><h2>Choose your role</h2><p class="subtle">Set the context for the records you need to review today.</p>
+          <div class="role-grid">
+            <button class="role-option active" type="button"><span class="role-icon indigo"><i data-lucide="shield"></i></span><span><strong>Super Admin</strong><small>Programme overview</small></span><i data-lucide="check-circle-2"></i></button>
+            <button class="role-option" type="button"><span class="role-icon green"><i data-lucide="building-2"></i></span><span><strong>Supervisor / CDPO</strong><small>Monitor centres</small></span></button>
+            <button class="role-option" type="button"><span class="role-icon coral"><i data-lucide="users"></i></span><span><strong>Anganwadi Worker</strong><small>Manage child records</small></span></button>
+          </div>
+          <form id="selectionForm" class="selection-form">
+            <label>District<select id="districtSelect"></select></label>
+            <label>Anganwadi centre<select id="anganwadiSelect"></select></label>
+            <button type="submit" class="primary-button">Open dashboard <i data-lucide="arrow-right"></i></button>
+          </form>
+          <div class="selection-summary"><i data-lucide="sparkles"></i><div><strong id="selectedSummary">Select a centre</strong><span id="selectedDetails">Centre health indicators will appear here.</span></div><b id="studentCount">0</b></div>
+        </div>
+      </section>
+    </main>
+    <script src="https://unpkg.com/lucide@latest"></script><script src="app.js"></script>
+  </body>
+</html>

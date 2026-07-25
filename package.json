@@ -1,0 +1,16 @@
+{
+  "name": "anganwadi-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.5.0",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.21.2",
+    "express-session": "^1.5.0"
+  }
+}

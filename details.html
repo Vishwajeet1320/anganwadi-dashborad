@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anganwadi Health Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app-page">
+  <aside class="sidebar" id="sidebar">
+    <a href="/" class="side-brand" title="Centres"><span class="brand-mark"><i data-lucide="heart-pulse"></i></span></a>
+    <nav class="main-nav">
+      <a class="nav-link" href="#dashboard" title="Dashboard"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a>
+      <a class="nav-link" href="#students" title="Students"><i data-lucide="users-round"></i><span>Students</span></a>
+      <a class="nav-link" href="#health" title="Health records"><i data-lucide="heart-pulse"></i><span>Health</span></a>
+      <a class="nav-link" href="#attendance" title="Attendance"><i data-lucide="calendar-check-2"></i><span>Attendance</span></a>
+      <a class="nav-link" href="#nutrition" title="Nutrition"><i data-lucide="apple"></i><span>Nutrition</span></a>
+      <a class="nav-link" href="#reports" title="Reports"><i data-lucide="bar-chart-3"></i><span>Reports</span></a>
+      <a class="nav-link" href="#tasks" title="Tasks"><i data-lucide="list-todo"></i><span>Tasks</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <a class="nav-link" href="#help" title="Help & support"><i data-lucide="circle-help"></i><span>Help</span></a>
+      <a class="nav-link" href="#settings" title="Settings"><i data-lucide="settings-2"></i><span>Settings</span></a>
+    </div>
+  </aside>
+  <main class="app-main" id="appMain">
+    <header class="app-header">
+      <button class="mobile-menu icon-button" id="mobileMenu" aria-label="Open navigation"><i data-lucide="menu"></i></button>
+      <div><p class="eyebrow" id="centerDistrict">Gujarat</p><h1 id="pageTitle">Centre overview</h1><p id="centerInfo" class="subtle">Loading records...</p></div>
+      <div class="header-actions">
+        <button class="date-chip" type="button"><i data-lucide="calendar-days"></i> 25 Jul 2026 <i data-lucide="chevron-down"></i></button>
+        <button class="icon-button" type="button" id="notificationButton" aria-label="Notifications"><i data-lucide="bell"></i><span class="notification-dot"></span></button>
+        <div class="user-avatar">SU</div>
+      </div>
+    </header>
+    <div id="view" aria-live="polite"></div>
+  </main>
+  <div id="modalRoot"></div>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="app.js"></script>
+</body>
+</html>
